@@ -1,0 +1,1 @@
+{"version":3,"file":"fetch.d.ts","sourceRoot":"","sources":["../../../src/lib/fetch.ts"],"names":[],"mappings":"AAEA,KAAK,KAAK,GAAG,OAAO,KAAK,CAAC;AAE1B,eAAO,MAAM,YAAY,GAAI,cAAc,KAAK,KAAG,KAUlD,CAAC;AAEF,eAAO,MAAM,cAAc,GAAI,MAAM,GAAG,yBAEvC,CAAC;AAEF,eAAO,MAAM,aAAa,GAAI,aAAa,MAAM,EAAE,gBAAgB,MAAM,OAAO,CAAC,MAAM,GAAG,IAAI,CAAC,EAAE,cAAc,KAAK,KAAG,KAetH,CAAC"}
