@@ -78,7 +78,7 @@ function _handleRequest(fetcher, method, url, options, parameters, body) {
                     throw result;
                 if (options === null || options === void 0 ? void 0 : options.noResolveJson)
                     return result;
-                return result;
+                return result.json();
             })
                 .then((data) => resolve(data))
                 .catch((error) => handleError(error, reject));

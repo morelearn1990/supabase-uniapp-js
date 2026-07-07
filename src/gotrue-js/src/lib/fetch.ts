@@ -91,7 +91,7 @@ async function _handleRequest(
       .then((result) => {
         if (!result.ok) throw result;
         if (options?.noResolveJson) return result;
-        return result;
+        return result.json();
       })
       .then((data) => resolve(data))
       .catch((error) => handleError(error, reject));
