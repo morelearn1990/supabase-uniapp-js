@@ -88,9 +88,9 @@ function _handleRequest(fetcher, method, url, options, parameters, body) {
 export function _sessionResponse(data) {
     var _a;
     let session = null;
-    if (hasSession(data.data)) {
-        session = Object.assign({}, data.data);
-        session.expires_at = expiresAt(data.data.expires_in);
+    if (hasSession(data)) {
+        session = Object.assign({}, data);
+        session.expires_at = expiresAt(data.expires_in);
     }
     const user = (_a = data.user) !== null && _a !== void 0 ? _a : data;
     return { data: { session, user }, error: null };
